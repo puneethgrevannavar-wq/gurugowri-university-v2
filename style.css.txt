@@ -1,0 +1,743 @@
+
+/* ========================================
+   GURUGOWRI UNIVERSITY
+   International University Website
+   Theme: Green, White & Gold
+======================================== */
+
+:root {
+  --green: #174b3b;
+  --dark: #103529;
+  --light-green: #e9f2ec;
+  --gold: #c6a45c;
+  --white: #ffffff;
+  --text: #34433b;
+  --muted: #718078;
+  --border: #e3ebe4;
+}
+
+/* GLOBAL SETTINGS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: var(--white);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ========================================
+   UNIVERSITY HEADER & BRANDING
+======================================== */
+
+.header {
+  min-height: 85px;
+  padding: 12px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 15px #0000000c;
+}
+
+/* UNIVERSITY LOGO */
+
+.logo {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--green);
+  font-weight: bold;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+}
+
+.logo span:last-child {
+  white-space: nowrap;
+}
+
+.logo small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  margin-top: 4px;
+}
+
+/* LOGO ICON */
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: bold;
+  color: var(--green);
+}
+
+/* NAVIGATION */
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.nav a {
+  transition: color 0.3s ease;
+}
+
+.nav a:hover {
+  color: var(--gold);
+}
+
+.portal-link {
+  color: var(--green);
+}
+
+/* MOBILE MENU */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  font-size: 27px;
+  cursor: pointer;
+  color: var(--green);
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  color: var(--white);
+  position: relative;
+
+  background:
+    linear-gradient(
+      90deg,
+      #0b3028ed,
+      #0b30287a,
+      #0b302822
+    ),
+    url("https://images.unsplash.com/photo-1562774053-701939374585?w=1800")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 700px;
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5.5vw, 68px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero h1 span {
+  color: #dfc68f;
+}
+
+.hero p {
+  max-width: 570px;
+  color: #e8f0eb;
+  font-size: 17px;
+  margin-bottom: 30px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  padding: 13px 22px;
+  display: inline-block;
+  border: 0;
+  border-radius: 3px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--green);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--dark);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid var(--white);
+  color: var(--white);
+}
+
+.btn-outline:hover {
+  background: var(--white);
+  color: var(--green);
+}
+
+.btn-light {
+  background: var(--white);
+  color: var(--green);
+  margin-top: 20px;
+}
+
+/* ========================================
+   UNIVERSITY HIGHLIGHTS
+======================================== */
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--green);
+  color: var(--white);
+  padding: 27px 6%;
+  text-align: center;
+}
+
+.highlights div {
+  border-right: 1px solid #ffffff35;
+}
+
+.highlights div:last-child {
+  border: 0;
+}
+
+.highlights strong,
+.highlights span {
+  display: block;
+}
+
+.highlights strong {
+  color: #dfc68f;
+  font-size: 19px;
+}
+
+.highlights span {
+  font-size: 12px;
+}
+
+/* ========================================
+   COMMON SECTIONS
+======================================== */
+
+.section {
+  padding: 85px 8%;
+}
+
+/* ========================================
+   ABOUT GURUGOWRI UNIVERSITY
+======================================== */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-image {
+  min-height: 390px;
+  background:
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1000")
+    center/cover;
+  border-radius: 5px;
+}
+
+.about-content h2,
+.section-heading h2,
+.contact-info h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  color: var(--green);
+  line-height: 1.2;
+  margin: 13px 0 20px;
+}
+
+.about-content p {
+  margin-bottom: 15px;
+  color: var(--muted);
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--green);
+  font-weight: bold;
+}
+
+/* ========================================
+   ACADEMIC PROGRAMS
+======================================== */
+
+.programs {
+  background: #f5f8f5;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 40px;
+}
+
+.section-heading p {
+  color: var(--muted);
+}
+
+.course-grid,
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.course-card,
+.portal-card {
+  background: var(--white);
+  padding: 30px 25px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.course-card:hover,
+.portal-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #183b2815;
+}
+
+.course-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.course-card h3,
+.portal-card h3 {
+  color: var(--green);
+  margin-bottom: 10px;
+}
+
+.course-card p,
+.portal-card p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.course-card a {
+  font-weight: bold;
+  color: var(--green);
+  font-size: 13px;
+}
+
+.notice {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 22px;
+}
+
+/* ========================================
+   ADMISSIONS SECTION
+======================================== */
+
+.admissions {
+  padding: 85px 8%;
+
+  background:
+    linear-gradient(
+      90deg,
+      #123e32ed,
+      #123e32c9
+    ),
+    url("https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=1500")
+    center/cover;
+
+  color: var(--white);
+}
+
+.admissions > div {
+  max-width: 650px;
+}
+
+.admissions h2 {
+  font: 42px/1.2 Georgia, serif;
+  margin: 15px 0;
+}
+
+.admissions p {
+  color: #e4ede7;
+}
+
+.light {
+  color: #dfc68f;
+}
+
+/* ========================================
+   CAMPUS LIFE
+======================================== */
+
+.campus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.campus-card {
+  min-height: 270px;
+  display: flex;
+  align-items: end;
+  padding: 22px;
+  border-radius: 5px;
+  color: var(--white);
+  font-size: 18px;
+  font-weight: bold;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  isolation: isolate;
+}
+
+.campus-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    transparent,
+    #102d23dc
+  );
+}
+
+.campus-one {
+  background-image:
+    url("https://images.unsplash.com/photo-1564981797816-1043664bf78d?w=800");
+}
+
+.campus-two {
+  background-image:
+    url("https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=800");
+}
+
+.campus-three {
+  background-image:
+    url("https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800");
+}
+
+/* ========================================
+   STUDENT, FACULTY & ADMIN PORTALS
+======================================== */
+
+.portals {
+  background: var(--light-green);
+}
+
+.portal-card .btn {
+  margin-top: 5px;
+}
+
+/* ========================================
+   CONTACT & ADMISSION ENQUIRY
+======================================== */
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+}
+
+.contact-info p {
+  margin: 17px 0;
+  color: var(--muted);
+}
+
+.contact-form {
+  padding: 30px;
+  background: #f5f8f5;
+  border-radius: 5px;
+}
+
+.contact-form h3 {
+  color: var(--green);
+  margin-bottom: 20px;
+  font-size: 23px;
+}
+
+.contact-form label {
+  display: block;
+  margin: 12px 0 5px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce5dd;
+  border-radius: 3px;
+  font: inherit;
+  font-size: 14px;
+  background: var(--white);
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--gold);
+  border-color: var(--green);
+}
+
+.contact-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.contact-form button {
+  margin-top: 18px;
+  width: 100%;
+}
+
+#formMessage {
+  margin-top: 12px;
+  color: var(--green);
+  font-size: 13px;
+}
+
+/* ========================================
+   GURUGOWRI UNIVERSITY FOOTER
+======================================== */
+
+.footer {
+  padding: 45px 8% 20px;
+  background: var(--dark);
+  color: var(--white);
+  text-align: center;
+}
+
+.footer h2 {
+  letter-spacing: 2px;
+  font-size: 24px;
+  font-family: Georgia, serif;
+  color: var(--white);
+}
+
+.footer p {
+  color: #c6d5cc;
+  font-size: 13px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 25px 0;
+  font-size: 13px;
+}
+
+.footer-links a:hover {
+  color: #dfc68f;
+}
+
+.copyright {
+  border-top: 1px solid #ffffff25;
+  padding-top: 20px;
+}
+
+/* ========================================
+   TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1000px) {
+  .nav {
+    gap: 12px;
+    font-size: 11px;
+  }
+
+  .logo {
+    font-size: 13px;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 760px) {
+
+  .header {
+    min-height: 72px;
+  }
+
+  .logo {
+    font-size: 13px;
+  }
+
+  .logo-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    padding: 20px 6%;
+    background: var(--white);
+    flex-direction: column;
+    align-items: flex-start;
+    box-shadow: 0 10px 15px #00000012;
+    font-size: 14px;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 60px 7%;
+  }
+
+  .highlights {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .highlights div:nth-child(2) {
+    border: 0;
+  }
+
+  .section {
+    padding: 60px 7%;
+  }
+
+  .about,
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-image {
+    min-height: 270px;
+  }
+
+  .course-grid,
+  .portal-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .campus-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .campus-card {
+    min-height: 230px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 480px) {
+
+  .logo {
+    font-size: 11px;
+  }
+
+  .logo small {
+    font-size: 8px;
+  }
+
+  .course-grid,
+  .portal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admissions h2 {
+    font-size: 32px;
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+
+  .footer h2 {
+    font-size: 20px;
+  }
+}
+
+/* ========================================
+   END OF GURUGOWRI UNIVERSITY CSS
+======================================== */
